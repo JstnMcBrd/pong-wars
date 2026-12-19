@@ -4,3 +4,6 @@ sortImports = true
 [lint]
 typeAware = true
 typeCheck = true
+
+[lint.categories]
+correctness = "error"

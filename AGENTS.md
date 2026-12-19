@@ -91,8 +91,6 @@ Workgroup sizes are not hardcoded. `gpu.ts` requests the adapter's highest compu
 
 Bun is the package manager, dev server, bundler, formatter, and linter. The linter also type-checks. `bunfig.toml` holds the formatter and linter settings that differ from Bun's defaults. `packageManager` in `package.json` pins the Bun version.
 
-`bun fmt` and `bun lint` are Bun's built-in commands, so `package.json` must not define scripts with those names.
-
 ### TypeScript
 
 `tsconfig.json` type-checks `src`. `src/wgsl.d.ts` declares the type of shader imports. Lint after each edit, which type-checks.

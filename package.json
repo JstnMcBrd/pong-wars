@@ -9,9 +9,9 @@
     "build": "bun build index.html --outdir dist --production"
   },
   "dependencies": {
-    "lucide": "^1.17.0"
+    "lucide": "1.17.0"
   },
   "devDependencies": {
-    "@types/web": "^0.0.354"
+    "@types/web": "0.0.354"
   }
 }

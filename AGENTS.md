@@ -91,15 +91,11 @@ Workgroup sizes are not hardcoded. `gpu.ts` requests the adapter's highest compu
 
 Bun is the package manager, dev server, bundler, formatter, and linter. The linter also type-checks. `bunfig.toml` holds the formatter and linter settings that differ from Bun's defaults. `packageManager` in `package.json` pins the Bun version.
 
-The Bun version is a canary build because `bun lint` is not in a stable release yet. CI does not work until a stable release replaces it, because `oven-sh/setup-bun` cannot install a pinned canary build.
-
 `bun fmt` and `bun lint` are Bun's built-in commands, so `package.json` must not define scripts with those names.
 
 ### TypeScript
 
-`tsconfig.json` type-checks `src`. It uses `@types/web` instead of the built-in `DOM` lib, because the TypeScript 7.0.2 `DOM` lib does not have WebGPU's bitflag namespaces, and Bun bundles TypeScript 7.0.2. The file tells when to undo this.
-
-`src/wgsl.d.ts` declares the type of shader imports. Lint after each edit, which type-checks.
+`tsconfig.json` type-checks `src`. `src/wgsl.d.ts` declares the type of shader imports. Lint after each edit, which type-checks.
 
 ### Static assets
 

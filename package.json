@@ -2,7 +2,7 @@
   "name": "pong-wars",
   "private": true,
   "license": "MIT",
-  "packageManager": "bun@1.4.4-canary.20261111.1",
+  "packageManager": "bun@1.5.0",
   "type": "module",
   "scripts": {
     "dev": "bun index.html",
@@ -10,8 +10,5 @@
   },
   "dependencies": {
     "lucide": "1.17.0"
-  },
-  "devDependencies": {
-    "@types/web": "0.0.354"
   }
 }
